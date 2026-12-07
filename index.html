@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Task Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>Interactive Task Board</h1>
+    <p id="headerCounter">Total: 0 | Done: 0</p>
+  </header>
+
+  <section class="toolbar">
+    <div class="add-group">
+      <input type="text" id="taskInput" placeholder="Enter task title...">
+      <select id="priorityInput">
+        <option value="Low">Low</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="High">High</option>
+      </select>
+      <button type="button" id="addTaskBtn">Add Task</button>
+    </div>
+
+    <div class="filter-group">
+      <input type="text" id="searchInput" placeholder="Search by title...">
+      <select id="filterPriority">
+        <option value="All">All</option>
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+      <button type="button" id="darkModeBtn">Dark Mode</button>
+    </div>
+  </section>
+
+  <main class="board" id="board">
+    <section class="column" data-column="todo">
+      <div class="column-header">
+        <h2>To Do</h2>
+        <span class="count-badge" id="todoCount">0</span>
+      </div>
+      <div class="task-list" id="todoList"></div>
+      <p class="empty-msg" id="todoEmpty">No tasks here yet</p>
+    </section>
+
+    <section class="column" data-column="inprogress">
+      <div class="column-header">
+        <h2>In Progress</h2>
+        <span class="count-badge" id="inprogressCount">0</span>
+      </div>
+      <div class="task-list" id="inprogressList"></div>
+      <p class="empty-msg" id="inprogressEmpty">No tasks here yet</p>
+    </section>
+
+    <section class="column" data-column="done">
+      <div class="column-header">
+        <h2>Done</h2>
+        <span class="count-badge" id="doneCount">0</span>
+      </div>
+      <div class="task-list" id="doneList"></div>
+      <p class="empty-msg" id="doneEmpty">No tasks here yet</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>     
